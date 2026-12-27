@@ -301,7 +301,7 @@ I think this is akin to subfields like the debate between `S4` vs `S5 Modal Logi
          | `F` | `F` | `T` (`F → F`) | `F` | `T` (`F → T`) | `T` (`T → T`) |
 
       * There are at least two ways to prove this  - both make use of the Classical Tautology (Material) **Weakening** (whose Truth Table is included above for clarity).
-         * First approach: let `(p → q)` stand for each half the **T-Scheme** and `c` be the Proposition `S ∈ C`. Both halves jointly entail **KFG**. (Proof. Obvious.)
+         * First approach: let `(p → q)` stand for each half of the **T-Scheme** and `c` be the Proposition `S ∈ C`. Both halves jointly entail **KFG**. (Proof. Obvious.)
          * Second approach: substitute `P` for `(p → q)` (`P → (c → P)`, which happens to be equivalent to `c → (p → q)` with substitutions), let `P` stand for `T-Scheme is Analytic (Tautological)`, and `c` be the Proposition `S ∈ C`. Since a Consequent's being **Analytic** (**Tautological**) cannot change the Truth Value of its **Material Implications**, so too is:
            *  `P → (C → P)` (e.g. - `P → (C → P) is Analytic (Tautological)`) 
                * `T-Scheme is Analytic (Tautological) → (S ∈ C → T-Scheme is Analytic (Tautological))` 
